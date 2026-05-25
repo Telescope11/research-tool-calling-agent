@@ -1,0 +1,62 @@
+[
+  {
+    "name": "search_paper",
+    "description": "Search the local research corpus by keyword.",
+    "parameters": {
+      "query": "string",
+      "top_k": "integer optional"
+    }
+  },
+  {
+    "name": "get_paper_metadata",
+    "description": "Return title, year, topic, and links for one paper.",
+    "parameters": {
+      "paper_id": "string"
+    }
+  },
+  {
+    "name": "extract_method_sections",
+    "description": "Return method-related sections from one paper.",
+    "parameters": {
+      "paper_id": "string"
+    }
+  },
+  {
+    "name": "extract_experiment_settings",
+    "description": "Extract datasets, baselines, metrics, and evidence from one paper.",
+    "parameters": {
+      "paper_id": "string"
+    }
+  },
+  {
+    "name": "compare_papers",
+    "description": "Compare multiple papers on requested aspects.",
+    "parameters": {
+      "paper_ids": "array[string]",
+      "aspects": "array[string] optional"
+    }
+  },
+  {
+    "name": "search_code_repo",
+    "description": "Return known code repository links for a paper.",
+    "parameters": {
+      "paper_title": "string"
+    }
+  },
+  {
+    "name": "generate_reproduction_plan",
+    "description": "Generate a structured reproduction plan using parsed paper evidence.",
+    "parameters": {
+      "paper_id": "string",
+      "constraints": "object optional"
+    }
+  },
+  {
+    "name": "verify_claim_with_sources",
+    "description": "Check whether a claim is supported by local paper evidence.",
+    "parameters": {
+      "claim": "string",
+      "paper_ids": "array[string]"
+    }
+  }
+]

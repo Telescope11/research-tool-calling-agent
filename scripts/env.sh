@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+export HF_HOME=/datacache/chenyi/huggingface
+export TRANSFORMERS_CACHE=/datacache/chenyi/huggingface
+export HF_DATASETS_CACHE=/datacache/chenyi/huggingface/datasets
+export RESEARCH_AGENT_ROOT=/work/chenyi/research-agent-training
+export RESEARCH_AGENT_PAPER_CACHE=/datacache/chenyi/papers
+export RESEARCH_AGENT_BACKUP=/archive/private/chenyi/research-agent-backup
+export PYTHONUSERBASE=/work/chenyi/research-agent-training/.pyuser
+export PATH="$PYTHONUSERBASE/bin:$PATH"
+export PYTHONPATH="$PYTHONUSERBASE/lib/python3.12/site-packages:${PYTHONPATH:-}"
+export PIP_CACHE_DIR=/datacache/chenyi/pip

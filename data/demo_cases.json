@@ -1,0 +1,32 @@
+[
+  {
+    "id": "dpo-reproduction-plan",
+    "title": "DPO reproduction plan",
+    "query": "Generate a reproduction plan for Direct Preference Optimization on one A100.",
+    "planner": "heuristic"
+  },
+  {
+    "id": "self-rag-method",
+    "title": "Self-RAG method",
+    "query": "How does Self-RAG decide when to retrieve?",
+    "planner": "heuristic"
+  },
+  {
+    "id": "react-method",
+    "title": "ReAct method",
+    "query": "Summarize the core method of ReAct.",
+    "planner": "heuristic"
+  },
+  {
+    "id": "toolformer-method",
+    "title": "Toolformer method",
+    "query": "Summarize the core method of Toolformer.",
+    "planner": "heuristic"
+  },
+  {
+    "id": "rag-experiments",
+    "title": "RAG experiment settings",
+    "query": "What datasets and metrics are used in Retrieval-Augmented Generation?",
+    "planner": "heuristic"
+  }
+]

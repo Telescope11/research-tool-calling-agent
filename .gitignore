@@ -1,0 +1,54 @@
+# Python/cache artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local temporary test/manual folders
+.tmp*/
+
+# Environments and local installs
+.venv/
+venv/
+env/
+.pyuser/
+vendor_pkgs/
+
+# Secrets and machine-local config
+.env
+.env.*
+*.key
+*.pem
+
+# Large model artifacts; keep lightweight reports/predictions for reproducibility.
+outputs/*
+!outputs/analysis/
+!outputs/analysis/**
+!outputs/demo_case_pack/
+!outputs/demo_case_pack/**
+!outputs/eval/
+!outputs/eval/**
+!outputs/evidence/
+!outputs/evidence/**
+!outputs/predictions/
+!outputs/predictions/**
+!outputs/*.json
+!outputs/*.md
+!outputs/*.log
+checkpoint-*/
+adapter_model*.safetensors
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Raw downloaded PDFs. Keep metadata and parsed JSON in git; regenerate/download PDFs separately.
+data/raw_papers/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

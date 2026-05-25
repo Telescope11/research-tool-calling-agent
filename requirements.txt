@@ -1,0 +1,9 @@
+pypdf>=4.0.0
+pyyaml>=6.0.0
+transformers>=4.44.0
+datasets>=2.18.0
+peft>=0.12.0
+trl>=0.11.0
+accelerate>=0.33.0
+tensorboard>=2.20.0
+torch

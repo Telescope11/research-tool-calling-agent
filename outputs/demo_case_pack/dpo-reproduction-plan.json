@@ -1,0 +1,60 @@
+{
+  "case_id": "dpo-reproduction-plan",
+  "title": "DPO reproduction plan",
+  "status": "ok",
+  "query": "Generate a reproduction plan for Direct Preference Optimization on one A100.",
+  "tool_calls": [
+    {
+      "name": "extract_experiment_settings",
+      "arguments": {
+        "paper_id": "dpo-2023"
+      }
+    },
+    {
+      "name": "generate_reproduction_plan",
+      "arguments": {
+        "paper_id": "dpo-2023",
+        "constraints": {
+          "compute": "one A100"
+        }
+      }
+    }
+  ],
+  "observations": [
+    {
+      "tool": "extract_experiment_settings",
+      "arguments": {
+        "paper_id": "dpo-2023"
+      },
+      "status": "ok",
+      "paper_id": "dpo-2023",
+      "datasets": [],
+      "metrics": [],
+      "baselines": [],
+      "evidence": "In this section, we empirically evaluate DPO’s ability to train policies directly from preferences. First, in a well-controlled text-generation setting, we ask: how efficiently does DPO trade off maximizing reward and minimizing KL-divergence with the reference policy, compared to common preference learning algorithms such as PPO? Next, we evaluate DPO’s performance on larger models and more difficult RLHF tasks, including summarization and dialogue. We find that with almost no tuning of hyperparameters, DPO tends to perform as well or better than strong baselines like RLHF with PPO as well as returning the best of N sampled trajectories under a learned reward function. Before presenting these results, we describe the experimental set-up; additional details are in Appendix C. Tasks. Our experiments explore three different open-ended text generation tasks. For all experiments, \b (i) (i) N..."
+    },
+    {
+      "tool": "generate_reproduction_plan",
+      "arguments": {
+        "paper_id": "dpo-2023",
+        "constraints": {
+          "compute": "one A100"
+        }
+      },
+      "status": "ok",
+      "paper_id": "dpo-2023",
+      "plan": {
+        "goal": "Reproduce core results for Direct Preference Optimization: Your Language Model is Secretly a Reward Model.",
+        "datasets": [],
+        "metrics": [],
+        "steps": [
+          "Prepare the listed datasets and preprocessing scripts.",
+          "Run the strongest available baseline.",
+          "Run the target method under matched decoding and retrieval settings.",
+          "Compare metrics and inspect failure cases."
+        ]
+      }
+    }
+  ],
+  "answer": "Question: Generate a reproduction plan for Direct Preference Optimization on one A100.\n\nEvidence-grounded answer:\n- [dpo-2023] Experiment evidence: datasets=not identified; metrics=not identified; In this section, we empirically evaluate DPO’s ability to train policies directly from preferences.\n- [dpo-2023] Reproduction plan: Prepare the listed datasets and preprocessing scripts.; Run the strongest available baseline.; Run the target method under matched decoding and retrieval settings.; Compare metrics and inspect failure cases."
+}

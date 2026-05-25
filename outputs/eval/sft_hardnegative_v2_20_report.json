@@ -1,0 +1,192 @@
+{
+  "summary": {
+    "tool_selection_accuracy": 0.65,
+    "argument_f1": 0.175,
+    "format_valid": 1.0,
+    "claim_support_rate": 0.05,
+    "plan_completeness": 0.6375,
+    "hallucination_flag": 0.0
+  },
+  "items": [
+    {
+      "id": "self-rag-2023-approach-tool-eval-v2",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "self-rag-2023-repro-tool-eval-v2",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "crag-2024-approach-tool-eval-v2",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "crag-2024-repro-tool-eval-v2",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "rag-2020-approach-tool-eval-v2",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "rag-2020-repro-tool-eval-v2",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "realm-2020-approach-tool-eval-v2",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "realm-2020-repro-tool-eval-v2",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "atlas-2022-approach-tool-eval-v2",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "atlas-2022-repro-tool-eval-v2",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 1.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "retro-2021-approach-tool-eval-v2",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "retro-2021-repro-tool-eval-v2",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "flare-2023-approach-tool-eval-v2",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "flare-2023-repro-tool-eval-v2",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "ircot-2022-approach-tool-eval-v2",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "ircot-2022-repro-tool-eval-v2",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "replug-2023-approach-tool-eval-v2",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "replug-2023-repro-tool-eval-v2",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "hyde-2022-approach-tool-eval-v2",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "hyde-2022-repro-tool-eval-v2",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    }
+  ]
+}

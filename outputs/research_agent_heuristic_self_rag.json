@@ -1,0 +1,70 @@
+{
+  "query": "How does Self-RAG decide when to retrieve?",
+  "tool_calls": [
+    {
+      "name": "search_paper",
+      "arguments": {
+        "query": "How does Self-RAG decide when to retrieve?",
+        "top_k": 3
+      }
+    },
+    {
+      "name": "extract_method_sections",
+      "arguments": {
+        "paper_id": "self-rag-2023"
+      }
+    }
+  ],
+  "observations": [
+    {
+      "tool": "search_paper",
+      "arguments": {
+        "query": "How does Self-RAG decide when to retrieve?",
+        "top_k": 3
+      },
+      "status": "ok",
+      "papers": [
+        {
+          "paper_id": "self-rag-2023",
+          "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+          "year": 2023,
+          "topic": "RAG",
+          "arxiv_url": "https://arxiv.org/abs/2310.11511",
+          "pdf_path": "data/raw_papers/self-rag-2023.pdf",
+          "code_url": "https://github.com/AkariAsai/self-rag",
+          "notes": "self-reflection retrieval and critique"
+        },
+        {
+          "paper_id": "rrhf-2023",
+          "title": "RRHF: Rank Responses to Align Language Models with Human Feedback",
+          "year": 2023,
+          "topic": "Preference Optimization",
+          "arxiv_url": "https://arxiv.org/abs/2304.05302",
+          "pdf_path": "data/raw_papers/rrhf-2023.pdf",
+          "code_url": "",
+          "notes": "rank response alignment"
+        },
+        {
+          "paper_id": "toolformer-2023",
+          "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+          "year": 2023,
+          "topic": "Tool Learning",
+          "arxiv_url": "https://arxiv.org/abs/2302.04761",
+          "pdf_path": "data/raw_papers/toolformer-2023.pdf",
+          "code_url": "",
+          "notes": "self-supervised tool use"
+        }
+      ]
+    },
+    {
+      "tool": "extract_method_sections",
+      "arguments": {
+        "paper_id": "self-rag-2023"
+      },
+      "status": "ok",
+      "paper_id": "self-rag-2023",
+      "method": "Preprint. S ELF - RAG : L EARNING TO R ETRIEVE , G ENERATE , AND C RITIQUE THROUGH S ELF -R EFLECTION Akari Asai† , Zeqiu Wu† , Yizhong Wang†§ , Avirup Sil‡ , Hannaneh Hajishirzi†§ † University of Washington § Allen Institute for AI ‡ IBM Research AI {akari,zeqiuwu,yizhongw,hannaneh}@cs.washington.edu, avi@us.ibm.com A BSTRACT arXiv:2310.11511v1 [cs.CL] 17 Oct 2023 Despite their remarkable capabilities, large language models (LLMs) often produce responses containing factual inaccuracies due to their sole reliance on the paramet- ric knowledge they encapsulate. Retrieval-Augmented Generation (RAG), an ad hoc approach that augments LMs with retrieval of relevant knowledge, decreases such issues. However, indiscriminately retrieving and incorporating a fixed number of retrieved passages, regardless of whether retrieval is necessary, or passages are relevant, diminishes LM versatility or can..."
+    }
+  ],
+  "answer": "Question: How does Self-RAG decide when to retrieve?\n\nEvidence-grounded answer:\n- Search matched: self-rag-2023 (Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection), rrhf-2023 (RRHF: Rank Responses to Align Language Models with Human Feedback), toolformer-2023 (Toolformer: Language Models Can Teach Themselves to Use Tools)\n- [self-rag-2023] Method evidence: However, indiscriminately retrieving and incorporating a fixed number of retrieved passages, regardless of whether retrieval is necessary, or passages are relevant, diminishes LM versatility or can..."
+}

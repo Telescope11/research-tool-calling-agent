@@ -1,0 +1,39 @@
+{
+  "query": "Generate a reproduction plan for Self-RAG on one A100.",
+  "tool_calls": [
+    {
+      "name": "generate_reproduction_plan",
+      "arguments": {
+        "paper_id": "self-rag-2023",
+        "constraints": {
+          "gpu_type": "A100"
+        }
+      }
+    }
+  ],
+  "observations": [
+    {
+      "tool": "generate_reproduction_plan",
+      "arguments": {
+        "paper_id": "self-rag-2023",
+        "constraints": {
+          "gpu_type": "A100"
+        }
+      },
+      "status": "ok",
+      "paper_id": "self-rag-2023",
+      "plan": {
+        "goal": "Reproduce core results for Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection.",
+        "datasets": [],
+        "metrics": [],
+        "steps": [
+          "Prepare the listed datasets and preprocessing scripts.",
+          "Run the strongest available baseline.",
+          "Run the target method under matched decoding and retrieval settings.",
+          "Compare metrics and inspect failure cases."
+        ]
+      }
+    }
+  ],
+  "answer": "Question: Generate a reproduction plan for Self-RAG on one A100.\n\nEvidence-grounded answer:\n- [self-rag-2023] Reproduction plan: Prepare the listed datasets and preprocessing scripts.; Run the strongest available baseline.; Run the target method under matched decoding and retrieval settings.; Compare metrics and inspect failure cases."
+}

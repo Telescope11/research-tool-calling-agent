@@ -1,0 +1,76 @@
+{
+  "case_id": "rag-experiments",
+  "title": "RAG experiment settings",
+  "status": "ok",
+  "query": "What datasets and metrics are used in Retrieval-Augmented Generation?",
+  "tool_calls": [
+    {
+      "name": "search_paper",
+      "arguments": {
+        "query": "What datasets and metrics are used in Retrieval-Augmented Generation?",
+        "top_k": 3
+      }
+    },
+    {
+      "name": "extract_experiment_settings",
+      "arguments": {
+        "paper_id": "retrieval-survey-2023"
+      }
+    }
+  ],
+  "observations": [
+    {
+      "tool": "search_paper",
+      "arguments": {
+        "query": "What datasets and metrics are used in Retrieval-Augmented Generation?",
+        "top_k": 3
+      },
+      "status": "ok",
+      "papers": [
+        {
+          "paper_id": "retrieval-survey-2023",
+          "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+          "year": 2023,
+          "topic": "Survey",
+          "arxiv_url": "https://arxiv.org/abs/2312.10997",
+          "pdf_path": "data/raw_papers/retrieval-survey-2023.pdf",
+          "code_url": "",
+          "notes": "RAG survey"
+        },
+        {
+          "paper_id": "ares-2023",
+          "title": "ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems",
+          "year": 2023,
+          "topic": "Evaluation",
+          "arxiv_url": "https://arxiv.org/abs/2311.09476",
+          "pdf_path": "data/raw_papers/ares-2023.pdf",
+          "code_url": "",
+          "notes": "RAG evaluation"
+        },
+        {
+          "paper_id": "rag-2020",
+          "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+          "year": 2020,
+          "topic": "RAG",
+          "arxiv_url": "https://arxiv.org/abs/2005.11401",
+          "pdf_path": "data/raw_papers/rag-2020.pdf",
+          "code_url": "https://github.com/huggingface/transformers/tree/main/examples/research_projects/rag",
+          "notes": "classic RAG baseline"
+        }
+      ]
+    },
+    {
+      "tool": "extract_experiment_settings",
+      "arguments": {
+        "paper_id": "retrieval-survey-2023"
+      },
+      "status": "ok",
+      "paper_id": "retrieval-survey-2023",
+      "datasets": [],
+      "metrics": [],
+      "baselines": [],
+      "evidence": ""
+    }
+  ],
+  "answer": "Question: What datasets and metrics are used in Retrieval-Augmented Generation?\n\nEvidence-grounded answer:\n- Search matched: retrieval-survey-2023 (Retrieval-Augmented Generation for Large Language Models: A Survey), ares-2023 (ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems), rag-2020 (Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks)"
+}

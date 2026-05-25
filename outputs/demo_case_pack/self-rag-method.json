@@ -1,0 +1,73 @@
+{
+  "case_id": "self-rag-method",
+  "title": "Self-RAG method",
+  "status": "ok",
+  "query": "How does Self-RAG decide when to retrieve?",
+  "tool_calls": [
+    {
+      "name": "search_paper",
+      "arguments": {
+        "query": "How does Self-RAG decide when to retrieve?",
+        "top_k": 3
+      }
+    },
+    {
+      "name": "extract_method_sections",
+      "arguments": {
+        "paper_id": "self-rag-2023"
+      }
+    }
+  ],
+  "observations": [
+    {
+      "tool": "search_paper",
+      "arguments": {
+        "query": "How does Self-RAG decide when to retrieve?",
+        "top_k": 3
+      },
+      "status": "ok",
+      "papers": [
+        {
+          "paper_id": "self-rag-2023",
+          "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+          "year": 2023,
+          "topic": "RAG",
+          "arxiv_url": "https://arxiv.org/abs/2310.11511",
+          "pdf_path": "data/raw_papers/self-rag-2023.pdf",
+          "code_url": "https://github.com/AkariAsai/self-rag",
+          "notes": "self-reflection retrieval and critique"
+        },
+        {
+          "paper_id": "rag-2020",
+          "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+          "year": 2020,
+          "topic": "RAG",
+          "arxiv_url": "https://arxiv.org/abs/2005.11401",
+          "pdf_path": "data/raw_papers/rag-2020.pdf",
+          "code_url": "https://github.com/huggingface/transformers/tree/main/examples/research_projects/rag",
+          "notes": "classic RAG baseline"
+        },
+        {
+          "paper_id": "flare-2023",
+          "title": "Active Retrieval Augmented Generation",
+          "year": 2023,
+          "topic": "RAG",
+          "arxiv_url": "https://arxiv.org/abs/2305.06983",
+          "pdf_path": "data/raw_papers/flare-2023.pdf",
+          "code_url": "",
+          "notes": "active retrieval"
+        }
+      ]
+    },
+    {
+      "tool": "extract_method_sections",
+      "arguments": {
+        "paper_id": "self-rag-2023"
+      },
+      "status": "ok",
+      "paper_id": "self-rag-2023",
+      "method": "Preprint. S ELF - RAG : L EARNING TO R ETRIEVE , G ENERATE , AND C RITIQUE THROUGH S ELF -R EFLECTION Akari Asai† , Zeqiu Wu† , Yizhong Wang†§ , Avirup Sil‡ , Hannaneh Hajishirzi†§ † University of Washington § Allen Institute for AI ‡ IBM Research AI {akari,zeqiuwu,yizhongw,hannaneh}@cs.washington.edu, avi@us.ibm.com A BSTRACT arXiv:2310.11511v1 [cs.CL] 17 Oct 2023 Despite their remarkable capabilities, large language models (LLMs) often produce responses containing factual inaccuracies due to their sole reliance on the paramet- ric knowledge they encapsulate. Retrieval-Augmented Generation (RAG), an ad hoc approach that augments LMs with retrieval of relevant knowledge, decreases such issues. However, indiscriminately retrieving and incorporating a fixed number of retrieved passages, regardless of whether retrieval is necessary, or passages are relevant, diminishes LM versatility or can..."
+    }
+  ],
+  "answer": "Question: How does Self-RAG decide when to retrieve?\n\nEvidence-grounded answer:\n- Search matched: self-rag-2023 (Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection), rag-2020 (Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks), flare-2023 (Active Retrieval Augmented Generation)\n- [self-rag-2023] Method evidence: However, indiscriminately retrieving and incorporating a fixed number of retrieved passages, regardless of whether retrieval is necessary, or passages are relevant, diminishes LM versatility or can..."
+}

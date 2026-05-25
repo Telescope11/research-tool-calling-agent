@@ -1,0 +1,63 @@
+{
+  "case_id": "toolformer-method",
+  "title": "Toolformer method",
+  "status": "ok",
+  "query": "Summarize the core method of Toolformer.",
+  "tool_calls": [
+    {
+      "name": "search_paper",
+      "arguments": {
+        "query": "Summarize the core method of Toolformer.",
+        "top_k": 3
+      }
+    },
+    {
+      "name": "extract_method_sections",
+      "arguments": {
+        "paper_id": "toolformer-2023"
+      }
+    }
+  ],
+  "observations": [
+    {
+      "tool": "search_paper",
+      "arguments": {
+        "query": "Summarize the core method of Toolformer.",
+        "top_k": 3
+      },
+      "status": "ok",
+      "papers": [
+        {
+          "paper_id": "toolformer-2023",
+          "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+          "year": 2023,
+          "topic": "Tool Learning",
+          "arxiv_url": "https://arxiv.org/abs/2302.04761",
+          "pdf_path": "data/raw_papers/toolformer-2023.pdf",
+          "code_url": "",
+          "notes": "self-supervised tool use"
+        },
+        {
+          "paper_id": "reflexion-2023",
+          "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+          "year": 2023,
+          "topic": "Agent",
+          "arxiv_url": "https://arxiv.org/abs/2303.11366",
+          "pdf_path": "data/raw_papers/reflexion-2023.pdf",
+          "code_url": "https://github.com/noahshinn024/reflexion",
+          "notes": "verbal feedback agent"
+        }
+      ]
+    },
+    {
+      "tool": "extract_method_sections",
+      "arguments": {
+        "paper_id": "toolformer-2023"
+      },
+      "status": "ok",
+      "paper_id": "toolformer-2023",
+      "method": "it constantly calls APIs without producing any ac- Table 3: Results on subsets of LAMA. Toolformer uses tual output. The effect of these modifications is the question answering tool for most examples, clearly explored in Section 5. outperforming all baselines of the same size and achiev- ing results competitive with GPT-3 (175B)."
+    }
+  ],
+  "answer": "Question: Summarize the core method of Toolformer.\n\nEvidence-grounded answer:\n- Search matched: toolformer-2023 (Toolformer: Language Models Can Teach Themselves to Use Tools), reflexion-2023 (Reflexion: Language Agents with Verbal Reinforcement Learning)\n- [toolformer-2023] Method evidence: Toolformer uses tual output."
+}

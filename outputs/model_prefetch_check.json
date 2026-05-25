@@ -1,0 +1,5 @@
+{
+  "status": "ok",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "local_files_only": true
+}

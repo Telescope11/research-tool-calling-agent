@@ -1,0 +1,912 @@
+{
+  "summary": {
+    "tool_selection_accuracy": 0.715,
+    "argument_f1": 0.165,
+    "format_valid": 1.0,
+    "claim_support_rate": 0.0,
+    "plan_completeness": 0.6975,
+    "hallucination_flag": 0.0
+  },
+  "items": [
+    {
+      "id": "self-rag-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "self-rag-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.75,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "crag-2024-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "crag-2024-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "rag-2020-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "rag-2020-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "realm-2020-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "realm-2020-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "atlas-2022-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "atlas-2022-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "retro-2021-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 1.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "retro-2021-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "flare-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "flare-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "ircot-2022-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "ircot-2022-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "replug-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "replug-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "hyde-2022-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "hyde-2022-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "react-2022-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "react-2022-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "toolformer-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "toolformer-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "gorilla-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "gorilla-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "toolllm-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "toolllm-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "api-bank-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "api-bank-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "toolalpaca-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "toolalpaca-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "art-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "art-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "autogpt-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "autogpt-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "voyager-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "voyager-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "reflexion-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "reflexion-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "generative-agents-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "generative-agents-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "plan-and-solve-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "plan-and-solve-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "tree-of-thoughts-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "tree-of-thoughts-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "least-to-most-2022-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "least-to-most-2022-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "dpo-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "dpo-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "rlhf-instructgpt-2022-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 1.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "rlhf-instructgpt-2022-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "ppo-2017-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "ppo-2017-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "rrhf-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "rrhf-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.75,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "kto-2024-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "kto-2024-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "orpo-2024-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "orpo-2024-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "grpo-2024-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "grpo-2024-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "constitutional-ai-2022-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "constitutional-ai-2022-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "mt-bench-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "mt-bench-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "helm-2022-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "helm-2022-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "bigbench-2022-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "bigbench-2022-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "mmlu-2020-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 1.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "mmlu-2020-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "truthfulqa-2021-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "truthfulqa-2021-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "gsm8k-2021-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "gsm8k-2021-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "human-eval-2021-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "human-eval-2021-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "webgpt-2021-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "webgpt-2021-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "swe-bench-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "swe-bench-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "codeact-2024-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "codeact-2024-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.75,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "smolagents-2025-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "smolagents-2025-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "longbench-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "longbench-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "lost-in-middle-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "lost-in-middle-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.75,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "ragas-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "ragas-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "ares-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "ares-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.5,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "retrieval-survey-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "retrieval-survey-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "agent-survey-2023-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.5,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "agent-survey-2023-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "tool-learning-survey-2024-method-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 1.0,
+      "hallucination_flag": 0.0
+    },
+    {
+      "id": "tool-learning-survey-2024-plan-eval",
+      "format_valid": 1.0,
+      "tool_selection_accuracy": 0.5,
+      "argument_f1": 0.0,
+      "claim_support_rate": 0.0,
+      "plan_completeness": 0.25,
+      "hallucination_flag": 0.0
+    }
+  ]
+}

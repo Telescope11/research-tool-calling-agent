@@ -1,0 +1,48 @@
+{
+  "models": [
+    {
+      "name": "Base_v2",
+      "metrics": {
+        "tool_selection_accuracy": 0.655,
+        "argument_f1": 0.03,
+        "format_valid": 1.0,
+        "claim_support_rate": 0.01,
+        "plan_completeness": 0.6825,
+        "hallucination_flag": 0.0
+      }
+    },
+    {
+      "name": "SFT_toolcall_v2",
+      "metrics": {
+        "tool_selection_accuracy": 0.66,
+        "argument_f1": 0.09,
+        "format_valid": 1.0,
+        "claim_support_rate": 0.01,
+        "plan_completeness": 0.6675,
+        "hallucination_flag": 0.0
+      }
+    },
+    {
+      "name": "SFT_hardnegative_v2",
+      "metrics": {
+        "tool_selection_accuracy": 0.705,
+        "argument_f1": 0.23,
+        "format_valid": 1.0,
+        "claim_support_rate": 0.01,
+        "plan_completeness": 0.6525,
+        "hallucination_flag": 0.0
+      }
+    },
+    {
+      "name": "DPO_toolcall_smoke5_v2",
+      "metrics": {
+        "tool_selection_accuracy": 0.705,
+        "argument_f1": 0.245,
+        "format_valid": 1.0,
+        "claim_support_rate": 0.01,
+        "plan_completeness": 0.6625,
+        "hallucination_flag": 0.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "files": [
+    {
+      "path": "data/dpo/train.jsonl",
+      "bytes": 132180,
+      "sha256": "c718ccafa60cae6371f02d58934c9ad7d2b75c8bfde9a6a99aa4d562ee84858a"
+    },
+    {
+      "path": "data/dpo/valid.jsonl",
+      "bytes": 14749,
+      "sha256": "5dc80363caade1a35cb2a3103c51697a8932ded68917c3661c8b6bc9a7254818"
+    },
+    {
+      "path": "data/eval/eval.jsonl",
+      "bytes": 60305,
+      "sha256": "76f44155ff43d7fb36c85d18f74a6cdd927f309699ff2065d6bb7be9755db016"
+    },
+    {
+      "path": "data/paper_list.csv",
+      "bytes": 9747,
+      "sha256": "c68f8984aa51e23f793827d4c5113669d2512451a46063de008a5f980d37d5c3"
+    },
+    {
+      "path": "data/paper_metadata.jsonl",
+      "bytes": 15050,
+      "sha256": "fb686cd5e25df93558ded3084dd27efbbf8708be41e1a3c1a42111ada7c7efb1"
+    },
+    {
+      "path": "data/parse_errors.jsonl",
+      "bytes": 206,
+      "sha256": "d89c642e3ffcb4ae4b2c30f17964f9065a289f34e75320c1a34ff14b3bc8873f"
+    },
+    {
+      "path": "data/parsed_papers/agent-survey-2023.json",
+      "bytes": 200927,
+      "sha256": "f9fba9ceef9dd3540950276b7f8253d3638dddfb4704a03633de5b7ef192cbec"
+    },
+    {
+      "path": "data/parsed_papers/api-bank-2023.json",
+      "bytes": 91223,
+      "sha256": "3062a544611b38998af1a488a472378c2c98073d020067a07ec253e219386259"
+    },
+    {
+      "path": "data/parsed_papers/ares-2023.json",
+      "bytes": 87987,
+      "sha256": "5f29352d61e91a2bba21a8efe4b9398e45e48eaf7fb7ce38763e015ed25158f7"
+    },
+    {
+      "path": "data/parsed_papers/art-2023.json",
+      "bytes": 133027,
+      "sha256": "b4736960437dc2531e2bbf1723576ce67de589a862328b49d0f755a91cafbbf0"
+    },
+    {
+      "path": "data/parsed_papers/atlas-2022.json",
+      "bytes": 164264,
+      "sha256": "94ecc0fea24c57701b18533ab441dc2f6989f496bb9440f297ed64cef1017f24"
+    },
+    {
+      "path": "data/parsed_papers/bigbench-2022.json",
+      "bytes": 517051,
+      "sha256": "fcb926ea7d162fba1a8b1573c826e6a8e71fab87a099de3359e41f35a25893f9"
+    },
+    {
+      "path": "data/parsed_papers/codeact-2024.json",
+      "bytes": 151960,
+      "sha256": "c864753547dc61cd8785a20ccf542cd08990a5ac2b80e685581a2135e0118e99"
+    },
+    {
+      "path": "data/parsed_papers/constitutional-ai-2022.json",
+      "bytes": 154875,
+      "sha256": "7a9e5323fec063d61877d76a1779459770540efb2f1ebafb83f09522ca92e953"
+    },
+    {
+      "path": "data/parsed_papers/crag-2024.json",
+      "bytes": 89250,
+      "sha256": "3049f139576178b28961fce67841dc1254b987cb6c05c9ed3959df8c06b6f6e9"
+    },
+    {
+      "path": "data/parsed_papers/dpo-2023.json",
+      "bytes": 137160,
+      "sha256": "931051c23be6c6dcb51afb41afb7226ae69cf065a0af4c5d89e3d19df9cba68c"
+    },
+    {
+      "path": "data/parsed_papers/flare-2023.json",
+      "bytes": 123568,
+      "sha256": "64264a2e4f37904e186c66c8587dbb1c7fdfed54c22e5eb902adc25545753a77"
+    },
+    {
+      "path": "data/parsed_papers/generative-agents-2023.json",
+      "bytes": 198072,
+      "sha256": "dc2af03aa1491a995e978867308e1ead59103c07713c9241785a116426807666"
+    },
+    {
+      "path": "data/parsed_papers/gorilla-2023.json",
+      "bytes": 102900,
+      "sha256": "4abd63636af7c5caa6fef4a2a00d1cb1bbdfb50f466407d58cb9952343886980"
+    },
+    {
+      "path": "data/parsed_papers/grpo-2024.json",
+      "bytes": 124316,
+      "sha256": "53f1c6ddb873497d7759f3cccf4ab83b84c6e8c62252b29b976eb470434c7603"
+    },
+    {
+      "path": "data/parsed_papers/gsm8k-2021.json",
+      "bytes": 69980,
+      "sha256": "578d44fea0c7610a22b67f0d1f45614e5d60e9957a224805bca63a1884fb916d"
+    },
+    {
+      "path": "data/parsed_papers/helm-2022.json",
+      "bytes": 835342,
+      "sha256": "c051b6ca59b3d6f20185385d68a568f5252ad2c984c10db6d84521b62cff0529"
+    },
+    {
+      "path": "data/parsed_papers/human-eval-2021.json",
+      "bytes": 237616,
+      "sha256": "0d6b5458d911d70ef93f1abe81f6d47af6b331fe45afc2a8fdb51162a66e4f40"
+    },
+    {
+      "path": "data/parsed_papers/hyde-2022.json",
+      "bytes": 63963,
+      "sha256": "8978caa8827d5baa5b8c77de8528798b6c29ecb87514a706833d481625d9ae5c"
+    },
+    {
+      "path": "data/parsed_papers/ircot-2022.json",
+      "bytes": 107446,
+      "sha256": "7e311f2182de596d2c087600fdb28e4de8eb25ba8064ca8643b92c9775188156"
+    },
+    {
+      "path": "data/parsed_papers/kto-2024.json",
+      "bytes": 115454,
+      "sha256": "b25bf881ef87ad882cda292748f90ba87eff1947d48a869ff439be3a039c70d8"
+    },
+    {
+      "path": "data/parsed_papers/least-to-most-2022.json",
+      "bytes": 247538,
+      "sha256": "305983ea2bb93e1bcd2592f278f6c984cafdfe0edf38e0662fb82bf161e5b221"
+    },
+    {
+      "path": "data/parsed_papers/longbench-2023.json",
+      "bytes": 102410,
+      "sha256": "693d6dfbde0300de3d2aa26792d9b5543b5b4debb8374cb4e4dfdadabb427c04"
+    },
+    {
+      "path": "data/parsed_papers/lost-in-middle-2023.json",
+      "bytes": 107742,
+      "sha256": "7ff2ef4c029d69284ce567326b971b4216d45a94bdb4c4cc84d5473e273f29db"
+    },
+    {
+      "path": "data/parsed_papers/mmlu-2020.json",
+      "bytes": 115193,
+      "sha256": "8e7fb41d9d3a7e855900d03cabf516fd642cf61fca34fb27b982e007ffab80cf"
+    },
+    {
+      "path": "data/parsed_papers/mt-bench-2023.json",
+      "bytes": 122549,
+      "sha256": "42b4f1cf495aa544068efb639997e1e5571fb1fc318f37077f0b25c1b03d6360"
+    },
+    {
+      "path": "data/parsed_papers/orpo-2024.json",
+      "bytes": 111203,
+      "sha256": "27e7fd84314a240b575e503687428282f07b8ca76fff9994c21a470547a4dfe4"
+    },
+    {
+      "path": "data/parsed_papers/plan-and-solve-2023.json",
+      "bytes": 90733,
+      "sha256": "b7c9f132e3f96a7943fa669ce602f94e4645c2c905a38726ecc8f631d94f038d"
+    },
+    {
+      "path": "data/parsed_papers/ppo-2017.json",
+      "bytes": 57078,
+      "sha256": "e048e82f4331c3d91dc2614d58e0caa25856ee373c5a3529ab7e467217174e90"
+    },
+    {
+      "path": "data/parsed_papers/rag-2020.json",
+      "bytes": 96295,
+      "sha256": "31d5f0951e6f211e335aae44bdf2c506b047db248bb4e5b06dedf8406d947b87"
+    },
+    {
+      "path": "data/parsed_papers/ragas-2023.json",
+      "bytes": 52193,
+      "sha256": "5588023a44cdf7cd5868eca3e951fc3359af986c109caba6558f965788f76a32"
+    },
+    {
+      "path": "data/parsed_papers/react-2022.json",
+      "bytes": 156955,
+      "sha256": "bf30a55b4c558d0f6cff33cae6bf792336ced13d738295a1cb0c8e49197f09c2"
+    },
+    {
+      "path": "data/parsed_papers/realm-2020.json",
+      "bytes": 77766,
+      "sha256": "7bc7bd7c23f5ed73240f35e972417a70bc4dad018c6abc63da99de2e470c51eb"
+    },
+    {
+      "path": "data/parsed_papers/reflexion-2023.json",
+      "bytes": 93885,
+      "sha256": "4f68074a51b3f986d0e3054eefff2f46e17279555720cbf9162f3a94c6f79f23"
+    },
+    {
+      "path": "data/parsed_papers/replug-2023.json",
+      "bytes": 74817,
+      "sha256": "c0711d3ef3c8e132f777e4e0254138206959be91079b7bbdb3c769866e566caa"
+    },
+    {
+      "path": "data/parsed_papers/retrieval-survey-2023.json",
+      "bytes": 159468,
+      "sha256": "ffbcbcc1e1f85b2e8e3ab74e9746439574d5574f1b1daf7a0e532bfd4434cb05"
+    },
+    {
+      "path": "data/parsed_papers/retro-2021.json",
+      "bytes": 227169,
+      "sha256": "bb869f36b06f7bb56c740e814614f3d13bca85b3f25455f26347f47cf1981cfe"
+    },
+    {
+      "path": "data/parsed_papers/rlhf-instructgpt-2022.json",
+      "bytes": 239219,
+      "sha256": "94b81d5977340b66fed813b154094dba017846bd9e615131b29044adc908fd86"
+    },
+    {
+      "path": "data/parsed_papers/rrhf-2023.json",
+      "bytes": 77747,
+      "sha256": "d1a6bcabdf6c26750c84550b9470e7c98cfc42400912f434ef9c8bfd8b45a45f"
+    },
+    {
+      "path": "data/parsed_papers/self-rag-2023.json",
+      "bytes": 129682,
+      "sha256": "93370e9902eb994793b27cbf8eaaddbe3bd12d355fd4bd87a07ecdc1fd5112e6"
+    },
+    {
+      "path": "data/parsed_papers/swe-bench-2023.json",
+      "bytes": 192197,
+      "sha256": "d3a6519578639d68e0f7be5db2162c6c3eb447cf599006378706c6817247f0dd"
+    },
+    {
+      "path": "data/parsed_papers/tool-learning-survey-2024.json",
+      "bytes": 425188,
+      "sha256": "08a556ca8aa26d60f3f17762bef6b5e14c78a6c271ef0e19c26a571c795b1698"
+    },
+    {
+      "path": "data/parsed_papers/toolalpaca-2023.json",
+      "bytes": 91700,
+      "sha256": "856d8c2b21c23265a8e3826c9a03ab0229c124aa2851bad284accd7599dca4c7"
+    },
+    {
+      "path": "data/parsed_papers/toolformer-2023.json",
+      "bytes": 104775,
+      "sha256": "53067a0669e7966731188fba7eca8d12b104274e32d960d848fdaee13e5de9a2"
+    },
+    {
+      "path": "data/parsed_papers/toolllm-2023.json",
+      "bytes": 123079,
+      "sha256": "b46873552e9ff835fa42b01ddbbc5abbda70f277db817c8f3e53c85a114f413d"
+    },
+    {
+      "path": "data/parsed_papers/tree-of-thoughts-2023.json",
+      "bytes": 90015,
+      "sha256": "1ad4b09538c1b65e8fa85299453433f7f47179dddea6b29ad2b8b9987cfef59f"
+    },
+    {
+      "path": "data/parsed_papers/truthfulqa-2021.json",
+      "bytes": 181476,
+      "sha256": "574bf686cf203ee0faad63977bc1acb99b0887922ce46d60a7337583cb218797"
+    },
+    {
+      "path": "data/parsed_papers/voyager-2023.json",
+      "bytes": 162240,
+      "sha256": "4c016107d19dbcafd1d9f51486a16c605d520cada3ac0dbbef4d5a9c8f7ea558"
+    },
+    {
+      "path": "data/parsed_papers/webgpt-2021.json",
+      "bytes": 130276,
+      "sha256": "4363637e767069df322dc0b72f4b31854ab06893b07b9616fca876bcd003fbc9"
+    },
+    {
+      "path": "data/sft/train.jsonl",
+      "bytes": 138532,
+      "sha256": "0259e4778794f7c29bdfd983add952c0cd70e45fd0b12863d06318f0755c8066"
+    },
+    {
+      "path": "data/sft/valid.jsonl",
+      "bytes": 15499,
+      "sha256": "f2c7da39efc71c580a647dd446291f3a03dfe59a0e2206c8e87256a2521b67ed"
+    }
+  ],
+  "file_count": 56
+}

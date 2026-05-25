@@ -1,0 +1,51 @@
+paper_id,title,year,topic,arxiv_url,pdf_url,code_url,notes
+self-rag-2023,"Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",2023,RAG,https://arxiv.org/abs/2310.11511,https://arxiv.org/pdf/2310.11511,https://github.com/AkariAsai/self-rag,self-reflection retrieval and critique
+crag-2024,"Corrective Retrieval Augmented Generation",2024,RAG,https://arxiv.org/abs/2401.15884,https://arxiv.org/pdf/2401.15884,,corrective retrieval and evaluator
+rag-2020,"Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",2020,RAG,https://arxiv.org/abs/2005.11401,https://arxiv.org/pdf/2005.11401,https://github.com/huggingface/transformers/tree/main/examples/research_projects/rag,classic RAG baseline
+realm-2020,"REALM: Retrieval-Augmented Language Model Pre-Training",2020,RAG,https://arxiv.org/abs/2002.08909,https://arxiv.org/pdf/2002.08909,,retrieval pretraining
+atlas-2022,"Few-shot Learning with Retrieval Augmented Language Models",2022,RAG,https://arxiv.org/abs/2208.03299,https://arxiv.org/pdf/2208.03299,https://github.com/facebookresearch/atlas,Atlas retrieval-augmented LM
+retro-2021,"Improving Language Models by Retrieving from Trillions of Tokens",2021,RAG,https://arxiv.org/abs/2112.04426,https://arxiv.org/pdf/2112.04426,,RETRO
+flare-2023,"Active Retrieval Augmented Generation",2023,RAG,https://arxiv.org/abs/2305.06983,https://arxiv.org/pdf/2305.06983,,active retrieval
+ircot-2022,"Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions",2022,RAG,https://arxiv.org/abs/2212.10509,https://arxiv.org/pdf/2212.10509,https://github.com/stonybrooknlp/ircot,interleaved retrieval and reasoning
+replug-2023,"REPLUG: Retrieval-Augmented Black-Box Language Models",2023,RAG,https://arxiv.org/abs/2301.12652,https://arxiv.org/pdf/2301.12652,,black-box retrieval augmentation
+hyde-2022,"Precise Zero-Shot Dense Retrieval without Relevance Labels",2022,RAG,https://arxiv.org/abs/2212.10496,https://arxiv.org/pdf/2212.10496,,HyDE hypothetical document retrieval
+react-2022,"ReAct: Synergizing Reasoning and Acting in Language Models",2022,Agent,https://arxiv.org/abs/2210.03629,https://arxiv.org/pdf/2210.03629,https://github.com/ysymyth/ReAct,reasoning and acting
+toolformer-2023,"Toolformer: Language Models Can Teach Themselves to Use Tools",2023,Tool Learning,https://arxiv.org/abs/2302.04761,https://arxiv.org/pdf/2302.04761,,self-supervised tool use
+gorilla-2023,"Gorilla: Large Language Model Connected with Massive APIs",2023,Tool Learning,https://arxiv.org/abs/2305.15334,https://arxiv.org/pdf/2305.15334,https://github.com/ShishirPatil/gorilla,API calling benchmark
+toolllm-2023,"ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs",2023,Tool Learning,https://arxiv.org/abs/2307.16789,https://arxiv.org/pdf/2307.16789,https://github.com/OpenBMB/ToolBench,ToolBench
+api-bank-2023,"API-Bank: A Comprehensive Benchmark for Tool-Augmented LLMs",2023,Tool Learning,https://arxiv.org/abs/2304.08244,https://arxiv.org/pdf/2304.08244,https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/api-bank,tool-augmented LLM benchmark
+toolalpaca-2023,"ToolAlpaca: Generalized Tool Learning for Language Models with 3000 Simulated Cases",2023,Tool Learning,https://arxiv.org/abs/2306.05301,https://arxiv.org/pdf/2306.05301,,simulated tool learning
+art-2023,"Automatic Tool Chain for Large Language Models",2023,Agent,https://arxiv.org/abs/2305.16504,https://arxiv.org/pdf/2305.16504,,automatic tool chain
+autogpt-2023,"AutoGPT: An Autonomous GPT-4 Experiment",2023,Agent,,,,autonomous agent reference
+voyager-2023,"Voyager: An Open-Ended Embodied Agent with Large Language Models",2023,Agent,https://arxiv.org/abs/2305.16291,https://arxiv.org/pdf/2305.16291,https://github.com/MineDojo/Voyager,skill library agent
+reflexion-2023,"Reflexion: Language Agents with Verbal Reinforcement Learning",2023,Agent,https://arxiv.org/abs/2303.11366,https://arxiv.org/pdf/2303.11366,https://github.com/noahshinn024/reflexion,verbal feedback agent
+generative-agents-2023,"Generative Agents: Interactive Simulacra of Human Behavior",2023,Agent,https://arxiv.org/abs/2304.03442,https://arxiv.org/pdf/2304.03442,,memory and reflection
+plan-and-solve-2023,"Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models",2023,Agent,https://arxiv.org/abs/2305.04091,https://arxiv.org/pdf/2305.04091,,planning prompt
+tree-of-thoughts-2023,"Tree of Thoughts: Deliberate Problem Solving with Large Language Models",2023,Agent,https://arxiv.org/abs/2305.10601,https://arxiv.org/pdf/2305.10601,https://github.com/princeton-nlp/tree-of-thought-llm,search over thoughts
+least-to-most-2022,"Least-to-Most Prompting Enables Complex Reasoning in Large Language Models",2022,Agent,https://arxiv.org/abs/2205.10625,https://arxiv.org/pdf/2205.10625,,problem decomposition
+dpo-2023,"Direct Preference Optimization: Your Language Model is Secretly a Reward Model",2023,Preference Optimization,https://arxiv.org/abs/2305.18290,https://arxiv.org/pdf/2305.18290,https://github.com/eric-mitchell/direct-preference-optimization,DPO
+rlhf-instructgpt-2022,"Training language models to follow instructions with human feedback",2022,Preference Optimization,https://arxiv.org/abs/2203.02155,https://arxiv.org/pdf/2203.02155,,InstructGPT RLHF
+ppo-2017,"Proximal Policy Optimization Algorithms",2017,RL,https://arxiv.org/abs/1707.06347,https://arxiv.org/pdf/1707.06347,,PPO foundation
+rrhf-2023,"RRHF: Rank Responses to Align Language Models with Human Feedback",2023,Preference Optimization,https://arxiv.org/abs/2304.05302,https://arxiv.org/pdf/2304.05302,,rank response alignment
+kto-2024,"KTO: Model Alignment as Prospect Theoretic Optimization",2024,Preference Optimization,https://arxiv.org/abs/2402.01306,https://arxiv.org/pdf/2402.01306,,KTO
+orpo-2024,"ORPO: Monolithic Preference Optimization without Reference Model",2024,Preference Optimization,https://arxiv.org/abs/2403.07691,https://arxiv.org/pdf/2403.07691,,ORPO
+grpo-2024,"DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",2024,Preference Optimization,https://arxiv.org/abs/2402.03300,https://arxiv.org/pdf/2402.03300,,GRPO introduced for reasoning
+constitutional-ai-2022,"Constitutional AI: Harmlessness from AI Feedback",2022,Preference Optimization,https://arxiv.org/abs/2212.08073,https://arxiv.org/pdf/2212.08073,,AI feedback
+mt-bench-2023,"Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",2023,Evaluation,https://arxiv.org/abs/2306.05685,https://arxiv.org/pdf/2306.05685,https://github.com/lm-sys/FastChat,LLM-as-judge
+helm-2022,"Holistic Evaluation of Language Models",2022,Evaluation,https://arxiv.org/abs/2211.09110,https://arxiv.org/pdf/2211.09110,https://github.com/stanford-crfm/helm,holistic eval
+bigbench-2022,"Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models",2022,Evaluation,https://arxiv.org/abs/2206.04615,https://arxiv.org/pdf/2206.04615,https://github.com/google/BIG-bench,BIG-bench
+mmlu-2020,"Measuring Massive Multitask Language Understanding",2020,Evaluation,https://arxiv.org/abs/2009.03300,https://arxiv.org/pdf/2009.03300,,MMLU
+truthfulqa-2021,"TruthfulQA: Measuring How Models Mimic Human Falsehoods",2021,Evaluation,https://arxiv.org/abs/2109.07958,https://arxiv.org/pdf/2109.07958,https://github.com/sylinrl/TruthfulQA,truthfulness eval
+gsm8k-2021,"Training Verifiers to Solve Math Word Problems",2021,Evaluation,https://arxiv.org/abs/2110.14168,https://arxiv.org/pdf/2110.14168,,GSM8K
+human-eval-2021,"Evaluating Large Language Models Trained on Code",2021,Evaluation,https://arxiv.org/abs/2107.03374,https://arxiv.org/pdf/2107.03374,,HumanEval
+webgpt-2021,"WebGPT: Browser-assisted question-answering with human feedback",2021,Agent,https://arxiv.org/abs/2112.09332,https://arxiv.org/pdf/2112.09332,,browser-assisted QA
+swe-bench-2023,"SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",2023,Code Agent,https://arxiv.org/abs/2310.06770,https://arxiv.org/pdf/2310.06770,https://github.com/princeton-nlp/SWE-bench,software engineering benchmark
+codeact-2024,"Executable Code Actions Elicit Better LLM Agents",2024,Code Agent,https://arxiv.org/abs/2402.01030,https://arxiv.org/pdf/2402.01030,,code actions for agents
+smolagents-2025,"smolagents: a smol library to build great agents",2025,Code Agent,,,,agent framework reference
+longbench-2023,"LongBench: A Bilingual, Multitask Benchmark for Long Context Understanding",2023,Evaluation,https://arxiv.org/abs/2308.14508,https://arxiv.org/pdf/2308.14508,https://github.com/THUDM/LongBench,long context eval
+lost-in-middle-2023,"Lost in the Middle: How Language Models Use Long Contexts",2023,Evaluation,https://arxiv.org/abs/2307.03172,https://arxiv.org/pdf/2307.03172,,long context retrieval
+ragas-2023,"RAGAS: Automated Evaluation of Retrieval Augmented Generation",2023,Evaluation,https://arxiv.org/abs/2309.15217,https://arxiv.org/pdf/2309.15217,https://github.com/explodinggradients/ragas,RAG evaluation
+ares-2023,"ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems",2023,Evaluation,https://arxiv.org/abs/2311.09476,https://arxiv.org/pdf/2311.09476,,RAG evaluation
+retrieval-survey-2023,"Retrieval-Augmented Generation for Large Language Models: A Survey",2023,Survey,https://arxiv.org/abs/2312.10997,https://arxiv.org/pdf/2312.10997,,RAG survey
+agent-survey-2023,"A Survey on Large Language Model based Autonomous Agents",2023,Survey,https://arxiv.org/abs/2308.11432,https://arxiv.org/pdf/2308.11432,,agent survey
+tool-learning-survey-2024,"Tool Learning with Foundation Models",2024,Survey,https://arxiv.org/abs/2304.08354,https://arxiv.org/pdf/2304.08354,,tool learning survey

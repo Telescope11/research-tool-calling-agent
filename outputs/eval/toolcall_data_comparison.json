@@ -1,0 +1,48 @@
+{
+  "models": [
+    {
+      "name": "Base",
+      "metrics": {
+        "tool_selection_accuracy": 0.715,
+        "argument_f1": 0.165,
+        "format_valid": 1.0,
+        "claim_support_rate": 0.0,
+        "plan_completeness": 0.6975,
+        "hallucination_flag": 0.0
+      }
+    },
+    {
+      "name": "SFT_old",
+      "metrics": {
+        "tool_selection_accuracy": 0.69,
+        "argument_f1": 0.15,
+        "format_valid": 1.0,
+        "claim_support_rate": 0.01,
+        "plan_completeness": 0.66,
+        "hallucination_flag": 0.0
+      }
+    },
+    {
+      "name": "DPO_old",
+      "metrics": {
+        "tool_selection_accuracy": 0.675,
+        "argument_f1": 0.15,
+        "format_valid": 1.0,
+        "claim_support_rate": 0.0,
+        "plan_completeness": 0.685,
+        "hallucination_flag": 0.0
+      }
+    },
+    {
+      "name": "SFT_toolcall",
+      "metrics": {
+        "tool_selection_accuracy": 0.79,
+        "argument_f1": 0.225,
+        "format_valid": 1.0,
+        "claim_support_rate": 0.01,
+        "plan_completeness": 0.6875,
+        "hallucination_flag": 0.0
+      }
+    }
+  ]
+}

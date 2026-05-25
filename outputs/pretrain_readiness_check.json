@@ -1,0 +1,44 @@
+{
+  "ready_for_training": true,
+  "checks": {
+    "sft_train": {
+      "status": "pass",
+      "value": 135,
+      "minimum": 135
+    },
+    "sft_observation_coverage": {
+      "status": "pass",
+      "value": 86,
+      "minimum": 80
+    },
+    "dpo_train": {
+      "status": "pass",
+      "value": 90,
+      "minimum": 90
+    },
+    "dpo_with_evidence": {
+      "status": "pass",
+      "value": 43,
+      "minimum": 40
+    },
+    "eval": {
+      "status": "pass",
+      "value": 100,
+      "minimum": 100
+    },
+    "eval_with_claims": {
+      "status": "pass",
+      "value": 96,
+      "minimum": 90
+    },
+    "core_evidence_quality": {
+      "status": "pass",
+      "value": 0,
+      "maximum": 0
+    },
+    "base_report_exists": {
+      "status": "pass",
+      "value": true
+    }
+  }
+}

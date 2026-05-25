@@ -1,0 +1,11 @@
+{
+  "parsed_papers": 48,
+  "sft_train": 225,
+  "sft_with_tool_observation": 86,
+  "sft_tool_call_json": 90,
+  "dpo_train": 180,
+  "dpo_with_evidence": 48,
+  "dpo_tool_call_json": 80,
+  "eval": 100,
+  "eval_with_claims": 96
+}
